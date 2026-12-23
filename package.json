@@ -1,0 +1,66 @@
+{
+  "name": "@fhgfillol/tasksjs",
+  "version": "1.0.0",
+  "description": "Small tasks for JavaScript game loops: sequences, parallels, waits, loading and easing without async or events",
+  "type": "module",
+  "main": "./dist/tasks.cjs",
+  "module": "./dist/tasks.js",
+  "types": "./dist/tasks.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/tasks.d.ts",
+        "default": "./dist/tasks.js"
+      },
+      "require": {
+        "types": "./dist/tasks.d.cts",
+        "default": "./dist/tasks.cjs"
+      }
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test",
+    "example": "vite serve --open /examples/basic/",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "keywords": [
+    "tasks",
+    "game-loop",
+    "sequence",
+    "tween",
+    "easing",
+    "asset-loading",
+    "javascript",
+    "game-development"
+  ],
+  "author": "Fabián García <fhgarcia@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fhgfillol/tasksjs.git"
+  },
+  "homepage": "https://github.com/fhgfillol/tasksjs#readme",
+  "bugs": "https://github.com/fhgfillol/tasksjs/issues",
+  "funding": [
+    {
+      "type": "ko_fi",
+      "url": "https://ko-fi.com/fhgfillol"
+    },
+    {
+      "type": "buymeacoffee",
+      "url": "https://buymeacoffee.com/fhgfillol"
+    }
+  ],
+  "devDependencies": {
+    "terser": "^5.36.0",
+    "vite": "^6.3.6"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
